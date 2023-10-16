@@ -22,22 +22,35 @@ Welcome to the all-human-wcag-audit wiki!
 ## ARIA
 
 Omschrijving: ze hebben geen aria toegevoegd aan de label. 
+Oplossing: div.inner.inner-full.animated-aria-label.required
 <img width="533" alt="Scherm­afbeelding 2023-10-16 om 11 52 28" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/442b7c2c-3f14-4c3a-bb5b-5bbd4442d070">
 
 ## BUTTONS
 
 Omschrijving: bij de button worden er meestal 1 tot 3 woorden gebruikt om te laten weten wat het is. Alleen hier is niet de juiste naamgeving voor gebruikt.
 
-Oplossing:
+Oplossing: shopping-cart#add-to-cart.btn.add-to-basket.js-add-to-cart
 <img width="535" alt="Scherm­afbeelding 2023-10-16 om 11 54 09" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/9d8a6a7b-d22d-4dfe-a9a1-469d13c10be6">
 
 ## IMG
 
 Omschrijving: Bij de images zijn er geen alt attributen voor gebruikt waardoor het niet duidelijk is wat de afbeelding is.
-Oplossing: hier moeten <img scr="" alt="">
+Oplossing: <img scr="korting.png" alt="nu-korting"> <img scr="sale.png" alt="sale">
 <img width="539" alt="Scherm­afbeelding 2023-10-16 om 11 54 45" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/e247f6d1-2e56-4787-9b44-72bbb1752a99">
 
 ## META
 Omschrijving: de meta tag word gebruik zodat je de pagina in en uit kunt zoomen
-Oplossing: hier moet the user-scalable="no" verwijderd word zodat je kunt in en uitzoomen.
+Oplossing: hier moet the <meta name="viewport"> inplaats van user-scalable="no" verwijderd word zodat je kunt in en uitzoomen.
 <img width="538" alt="Scherm­afbeelding 2023-10-16 om 11 55 21" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/50cc5831-6a8e-404b-8255-591e8391bbde">
+
+## CONTRAST
+
+Omschrijving: het contrast van de tekst is te laag.
+Oplossing: Zorg voor een kleurcontrast van minimaal 4,5:1 voor kleine tekst of 3:1 voor grote tekst.
+<img width="528" alt="Scherm­afbeelding 2023-10-16 om 12 47 15" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/b2612616-7d6b-449b-977a-a858cc198e60">
+
+## NAVIGATIE
+
+Omschrijving: Hier hebben ze geen id gebruikt voor de navigatie.
+Oplossing: shopping-cart#
+<img width="535" alt="Scherm­afbeelding 2023-10-16 om 12 53 16" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/7cf7eb65-310d-4340-a908-bb26c1b66ace">

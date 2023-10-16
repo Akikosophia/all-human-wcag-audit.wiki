@@ -21,23 +21,23 @@ Welcome to the all-human-wcag-audit wiki!
 
 ## ARIA
 
-Ze hebben geen aria toegevoegd aan de label. 
+Omschrijving: ze hebben geen aria toegevoegd aan de label. 
 <img width="533" alt="Scherm­afbeelding 2023-10-16 om 11 52 28" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/442b7c2c-3f14-4c3a-bb5b-5bbd4442d070">
 
 ## BUTTONS
 
-Bij de button worden er meestal 1 tot 3 woorden gebruikt om te laten weten wat het is. Alleen hier is niet de juiste naamgeving voor gebruikt.
+Omschrijving: bij de button worden er meestal 1 tot 3 woorden gebruikt om te laten weten wat het is. Alleen hier is niet de juiste naamgeving voor gebruikt.
 
-code.
+Oplossing:
 <img width="535" alt="Scherm­afbeelding 2023-10-16 om 11 54 09" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/9d8a6a7b-d22d-4dfe-a9a1-469d13c10be6">
 
 ## IMG
 
-Bij de images zijn er geen alt attributen voor gebruikt waardoor het niet duidelijk is wat de afbeelding is.
-
-code.
+Omschrijving: Bij de images zijn er geen alt attributen voor gebruikt waardoor het niet duidelijk is wat de afbeelding is.
+Oplossing: hier moeten <img scr="" alt="">
 <img width="539" alt="Scherm­afbeelding 2023-10-16 om 11 54 45" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/e247f6d1-2e56-4787-9b44-72bbb1752a99">
 
 ## META
-
+Omschrijving: de meta tag word gebruik zodat je de pagina in en uit kunt zoomen
+Oplossing: hier moet the user-scalable="no" verwijderd word zodat je kunt in en uitzoomen.
 <img width="538" alt="Scherm­afbeelding 2023-10-16 om 11 55 21" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/50cc5831-6a8e-404b-8255-591e8391bbde">

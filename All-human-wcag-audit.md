@@ -1,6 +1,4 @@
-Welcome to the all-human-wcag-audit wiki!
 
-# Opdracht : ALL HUMAN - WCAG AUDIT
 
 # 1. Lighthouse Audit 
 
@@ -54,3 +52,5 @@ Oplossing: Zorg voor een kleurcontrast van minimaal 4,5:1 voor kleine tekst of 3
 Omschrijving: Hier hebben ze geen id gebruikt voor de navigatie.
 Oplossing: shopping-cart#
 <img width="535" alt="Scherm­afbeelding 2023-10-16 om 12 53 16" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/7cf7eb65-310d-4340-a908-bb26c1b66ace">
+
+# Handmatige test

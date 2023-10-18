@@ -48,3 +48,13 @@
 <img width="535" alt="Scherm­afbeelding 2023-10-16 om 12 53 16" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/7cf7eb65-310d-4340-a908-bb26c1b66ace">
 
 # Handmatige test
+
+## Keyboard test
+De keyboard test reageerde niet op de website van de Hema, daarom heb ik het nog getest op de website van de Zara en daar kwam wel een kader om de tekst heen te staan. De conclusie is dat het niet werkt op de Hema website.
+
+##  Screenreader test
+De voice over deed het wel bij de homepage van de Hema alleen ging de voice over meteen alle informatie doorgeven van het account terwijl je dat niet wilt want je hebt nog niet aangegeven dat je dat wilt. 
+
+De voice over test op de website van een kleding item bij de Hema was nogal lastig omdat hij niet alles pakte soms sloeg hij tekst of buttons of labels over. Bij de website van de Zara ging het heel soepel hij pakte alle informatie die er was op van tekst naar buttons en ook de gekleurde items van de foto's.
+
+

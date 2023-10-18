@@ -3,15 +3,15 @@
 # 1. Lighthouse Audit 
 
 ## Zara
-<img width="1440" alt="Scherm­afbeelding 2023-10-16 om 11 29 25" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/343febd0-f93d-467a-b2ee-6a987f9de3b4">
+<img width="1236" alt="Scherm­afbeelding 2023-10-16 om 11 29 25" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/3ef11fa0-e7ff-4168-8ddb-5e6d265c0e13">
 
 ## Hema
-<img width="1440" alt="Scherm­afbeelding 2023-10-16 om 11 39 50" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/b0285378-225f-4359-a263-b25180c59dff">
+<img width="1239" alt="Scherm­afbeelding 2023-10-16 om 11 39 50" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/3e7314a4-88e7-44f4-96f7-325a5c08f7a8">
+
 
 ## S.E.W.
-<img width="1440" alt="Scherm­afbeelding 2023-10-16 om 11 39 55" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/82b6a693-fd29-4504-8863-dfa9bf014b53">
+<img width="1240" alt="Scherm­afbeelding 2023-10-16 om 11 39 55" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/f5d8aa0a-a82b-4c1c-b14b-f089081f21e6">
 
-2. 
 
 # Hema
 

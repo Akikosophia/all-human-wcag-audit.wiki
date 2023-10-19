@@ -66,6 +66,7 @@ De screenreader test op de website van een kleding item bij de Hema was nogal la
 De heading heb ik bij de Hema website en ook bij de Zara website getest, sommige headers kon ik niet zien er zaten geen outline om de kopjes heen. Bij de landmarks van de Hema stond zag ik geen outline om de zoek balk. Bij de Landmarks van de website van de Zara zag ik alleen geen outline om de navigatie.
 
 
+## Interactive Elements
 
 
 

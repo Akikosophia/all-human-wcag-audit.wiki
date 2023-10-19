@@ -47,14 +47,26 @@
 * Oplossing: shopping-cart#
 <img width="535" alt="Scherm­afbeelding 2023-10-16 om 12 53 16" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/7cf7eb65-310d-4340-a908-bb26c1b66ace">
 
+## Heading
+* Omschrijving: Hier hebben ze de verkeerde header voor gebruikt
+* Oplossing: H4 inplaats van H3
+<img width="540" alt="Scherm­afbeelding 2023-10-19 om 10 35 20" src="https://github.com/Akikosophia/all-human-wcag-audit/assets/144008863/421625c2-94d0-45d6-8892-a73a849a3dea">
+
 # Handmatige test
 
 ## Keyboard test
-De keyboard test reageerde niet op de website van de Hema, daarom heb ik het nog getest op de website van de Zara en daar kwam wel een kader om de tekst heen te staan. De conclusie is dat het niet werkt op de Hema website.
+De keyboard test reageerde niet op de website van de Hema, daarom heb ik het nog getest op de website van de Zara en daar kwam wel een outline om de tekst heen te staan. De conclusie is dat het niet werkt op de Hema website.
 
 ##  Screenreader test
-De voice over deed het wel bij de homepage van de Hema alleen ging de voice over meteen alle informatie doorgeven van het account terwijl je dat niet wilt want je hebt nog niet aangegeven dat je dat wilt. 
+De screenreader (voice-over) deed het wel bij de homepage van de Hema alleen ging de voice over meteen alle informatie doorgeven van het account terwijl je dat niet wilt want je hebt nog niet aangegeven dat je dat wilt. 
 
-De voice over test op de website van een kleding item bij de Hema was nogal lastig omdat hij niet alles pakte soms sloeg hij tekst of buttons of labels over. Bij de website van de Zara ging het heel soepel hij pakte alle informatie die er was op van tekst naar buttons en ook de gekleurde items van de foto's.
+De screenreader test op de website van een kleding item bij de Hema was nogal lastig omdat hij niet alles pakte soms sloeg hij tekst of buttons of labels over. Bij de website van de Zara ging het heel soepel hij pakte alle informatie die er was op van tekst naar buttons en ook de gekleurde items van de foto's.
+
+## Heading and Landmarks
+De heading heb ik bij de Hema website en ook bij de Zara website getest, sommige headers kon ik niet zien er zaten geen outline om de kopjes heen. Bij de landmarks van de Hema stond zag ik geen outline om de zoek balk. Bij de Landmarks van de website van de Zara zag ik alleen geen outline om de navigatie.
+
+
+
+
 
 
